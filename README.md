@@ -45,7 +45,7 @@ The add-on measures the wall thickness, stands doors on the floor and lines wind
 - No arched openings and no sliding doors yet.
 - Your own materials in the four slots (frame, leaves, glass, metal) stay when you change settings.
 
-The people in the pictures are from [Scale People](https://github.com/magfg2020-sudo/scale-people), another free add-on. For balconies and stairs: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences).
+The people in the pictures are from [Scale People](https://github.com/magfg2020-sudo/scale-people), another free add-on. For balconies and stairs: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences). For the roof: [Roofs](https://github.com/magfg2020-sudo/roofs).
 
 ## Tests
 
