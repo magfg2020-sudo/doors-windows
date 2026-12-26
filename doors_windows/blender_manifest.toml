@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "doors_windows"
+version = "1.0.0"
+name = "Doors and Windows"
+tagline = "Click a wall to cut an opening and fit a door or window"
+maintainer = "Silhouette People"
+type = "add-on"
+website = "https://github.com/magfg2020-sudo/doors-windows"
+tags = ["Add Mesh", "Modeling", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]

@@ -1,0 +1,36 @@
+Click a wall and a door or window is there, with its opening cut into the wall. Change the size, style or position whenever you like, and the hole follows.
+
+**It fits the wall.** The add-on measures how thick the wall is, stands doors on the floor and lines windows up with each other. An outline shows where the next one goes.
+
+**Open and close.** One angle opens the door or window. You can keyframe it, and it renders on computers without the add-on.
+
+### What's included
+
+- Four doors: panel, plain, glazed, double glass door
+- Three windows: plain, with bars, fixed
+- *Only the opening*: cuts the wall and adds nothing
+- Width, height, number of leaves and panes, frame, boards around, window sill, handle, hinge side, opening direction
+- Drag one with G: it slides along its wall. Copy it with Shift+D: the copy gets its own hole. Delete it: the wall closes
+- *Move with a Click* puts one on another wall
+- *Same for All Selected* gives several the same settings
+- *Make Plain Mesh* when you want to model on by hand
+
+The wall itself is never changed: the holes are one Boolean modifier on it. Put your own materials in the four slots and they stay when you change settings.
+
+### How to use it
+
+1. Open the sidebar in the 3D Viewport (N) and choose the *Doors* tab.
+2. Press *Click to Place Doors* or *Click to Place Windows*.
+3. Click on walls. Backspace removes the last one, Enter, right click or Esc finishes.
+
+### Good to know
+
+- Walls must be mesh objects. Boxes, flat planes and walls with a Solidify modifier work. A solid block gets a recess instead of a hole.
+- Sizes assume that your scene is in real units: 1 Blender unit is 1 m at the default unit scale.
+- Every opening makes the wall slower to update. With 30 windows in one wall a change takes about a third of a second.
+- No arched openings and no sliding doors yet.
+- The sizes are starting points, not building advice.
+
+The people in the pictures are from Scale People, another free add-on, and are not included.
+
+Free for personal and commercial work.
