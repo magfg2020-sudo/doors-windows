@@ -45,7 +45,7 @@ The add-on measures the wall thickness, stands doors on the floor and lines wind
 - No arched openings and no sliding doors yet.
 - Your own materials in the four slots (frame, leaves, glass, metal) stay when you change settings.
 
-The people in the pictures are from [Scale People](https://github.com/magfg2020-sudo/scale-people), another free add-on. For balconies and stairs: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences). For the roof: [Roofs](https://github.com/magfg2020-sudo/roofs). For the shelves inside: [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves). For the terrace: [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights). New: [Paths and Paving](https://github.com/magfg2020-sudo/paths-paving) lays cobbles, bricks and slabs.
+The people in the pictures are from [Scale People](https://github.com/magfg2020-sudo/scale-people), another free add-on. For balconies and stairs: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences). For the roof: [Roofs](https://github.com/magfg2020-sudo/roofs). For the shelves inside: [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves). For the terrace: [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights). New: [Paths and Paving](https://github.com/magfg2020-sudo/paths-paving) lays cobbles, bricks and slabs. New: [Curtains and Blinds](https://github.com/magfg2020-sudo/curtains-blinds) hangs curtains at your windows.
 
 Want to do it with Blender's own tools? [Cut windows and doors into a wall](https://magfg2020-sudo.github.io/people-silhouettes/windows-in-a-wall.html), with a free .blend file.
 
